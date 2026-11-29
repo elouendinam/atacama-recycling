@@ -423,4 +423,21 @@ a.ig-follow:hover{filter:brightness(1.1)}
   .ig-qr{display:none}
   .phone{width:min(320px,88vw);border-radius:40px}
 }
-@media (hover:none){.phone{transform:none!important}}
+
+
+/* ---------- motion: reveal on scroll, counters, marquee, floating phone ---------- */
+.js-anim .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js-anim .reveal.in{opacity:1;transform:none}
+.js-anim .hero .wrap > *{animation:heroUp .9s var(--ease) both;animation-delay:calc(var(--i,0) * .08s + .15s)}
+@keyframes heroUp{from{opacity:0;transform:translateY(22px)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-12px) rotate(-1deg)}}
+@media (max-width:700px){
+  .partners .wrap{display:block;overflow:hidden}
+  .partners-label{display:block;max-width:none;margin-bottom:16px}
+  .partners ul{flex-wrap:nowrap;width:max-content;gap:0 40px;justify-content:flex-start;animation:marquee 22s linear infinite}
+  .partners li{padding-right:0}
+}
+@media (min-width:701px){.partners li.dup{display:none}}
+@media (hover:none){.phone{animation:float 6s ease-in-out infinite}}
+@media (prefers-reduced-motion:reduce){.js-anim .reveal{opacity:1;transform:none}.partners ul,.phone{animation:none!important}}
