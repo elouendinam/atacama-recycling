@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elouendinam.github.io/atacama-recycling/sitemap.xml

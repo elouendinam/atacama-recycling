@@ -1,0 +1,4 @@
+Mettre ici les photos de l'equipe en .jpg, portrait (4:5 de preference) :
+viktoria-legin.jpg, elouen-dinam.jpg, henry-renz.jpg, kai-konigbauer.jpg,
+francisca-silva.jpg, juliana-morais.jpg, miriam-bohm.jpg
+Sans photo, le site affiche les initiales.
