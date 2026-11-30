@@ -163,7 +163,7 @@
       ["", num(litres, 1) + " L", T.o_l.replace("{h}", num(litres * 3))],
       ["", num(kg) + " kg", T.o_kg]
     ] : [
-      ["hl", clp(v * 85000), T.o_fee],
+      ["hl", clp(v * 120000), T.o_fee],
       ["", num(m2) + " m²", T.o_m2b],
       ["", num(homes) + " " + T.homes, T.o_homes],
       ["", num(litres) + " L", T.o_lb]
